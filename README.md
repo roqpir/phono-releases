@@ -24,7 +24,7 @@ Die Team-Tasten zeigen, wer frei ist, telefoniert oder gerade angerufen wird. Da
 
 <img src="bilder/anlagen.webp" alt="Mehrere Anlagen, eine App: das Anruffenster mit Stumm, Tastenfeld, Halten und Weiterleiten.">
 
-phono läuft mit STARFACE und easybell und mit anderen Telefonanlagen und Anbietern, die SIP sprechen. Gespräche sind verschlüsselt (TLS und SRTP) und in HD (G.722), wenn die Anlage es unterstützt.
+phono läuft mit STARFACE, easybell und anderen Anbietern, die SIP sprechen. Gespräche sind verschlüsselt (TLS und SRTP) und in HD (G.722), wenn der Anbieter es unterstützt.
 
 <br>
 
